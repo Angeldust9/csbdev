@@ -1,0 +1,21 @@
+<html>
+  <body></body>
+  <script>
+    var atoba = new URLSearchParams(window.location.search).get("qx");
+    
+    var c;
+    try{
+      c = atob(atoba);
+    console.log(atoba);
+    } catch(error){
+      c = atoba
+      console.log(error);
+    }
+    var ln = "https://improved-login.appwrite.network#";
+    var rgi = ln + c;
+    // window.location.replace(rgi);
+    window.location = rgi;
+  </script>
+</html>
+  </script>
+</body>
